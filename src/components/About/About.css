@@ -1,0 +1,8 @@
+.about-body { max-width: 900px; }
+
+.about-para {
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--white-80);
+  margin-bottom: 22px;
+}

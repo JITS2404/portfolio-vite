@@ -1,0 +1,47 @@
+.ach-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.ach-card {
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.ach-number {
+  font-family: var(--font);
+  font-size: 48px;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--teal), var(--purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+
+.ach-label {
+  font-family: var(--font);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.ach-desc {
+  font-family: var(--font);
+  font-size: 13px;
+  color: var(--white-50);
+  line-height: 1.5;
+}
+
+@media (max-width: 1024px) {
+  .ach-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .ach-grid { grid-template-columns: 1fr; }
+}

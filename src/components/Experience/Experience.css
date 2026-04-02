@@ -1,0 +1,106 @@
+.exp-timeline {
+  position: relative;
+  padding-left: 60px;
+}
+
+.exp-line {
+  position: absolute;
+  left: 16px;
+  top: 0; bottom: 0;
+  width: 1px;
+  background: linear-gradient(180deg, var(--purple), var(--pink));
+}
+
+.exp-row {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.exp-dot {
+  position: absolute;
+  left: -52px;
+  top: 28px;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--pink);
+  box-shadow: 0 0 12px var(--pink);
+  border: 2px solid var(--bg);
+}
+
+.exp-card {
+  padding: 28px 32px;
+}
+
+.exp-type-badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--purple);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 4px 10px;
+  margin-bottom: 14px;
+  background: var(--purple-dim);
+}
+
+.exp-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 6px;
+}
+
+.exp-company {
+  font-size: 15px;
+  color: var(--pink);
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.exp-meta {
+  font-size: 14px;
+  color: var(--white-60);
+  margin-bottom: 14px;
+}
+
+.exp-meta strong {
+  color: var(--white-80);
+  font-weight: 600;
+}
+
+.exp-summary {
+  font-size: 15px;
+  color: var(--white-80);
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.exp-points {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.exp-points li {
+  font-size: 14px;
+  color: var(--white-60);
+  line-height: 1.6;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.exp-bullet {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--white-40);
+  flex-shrink: 0;
+  margin-top: 7px;
+}
+
+@media (max-width: 768px) {
+  .exp-timeline { padding-left: 30px; }
+  .exp-dot { left: -22px; }
+  .exp-card { padding: 20px; }
+}

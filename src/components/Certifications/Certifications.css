@@ -1,0 +1,42 @@
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.cert-medal {
+  font-size: 28px;
+  opacity: 0.6;
+}
+
+.cert-icon-box {
+  width: 52px; height: 52px;
+  background: var(--purple-dim);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.cert-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.4;
+}
+
+.cert-issuer {
+  font-size: 14px;
+  color: var(--pink);
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .certs-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 500px) {
+  .certs-grid { grid-template-columns: 1fr; }
+}
